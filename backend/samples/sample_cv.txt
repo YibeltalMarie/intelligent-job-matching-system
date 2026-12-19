@@ -1,0 +1,17 @@
+Meron Alemu
+Backend Developer | Addis Ababa
+
+SUMMARY
+Backend developer with 4 years of experience building REST APIs with Python and Flask.
+
+EXPERIENCE
+Software Engineer, Kifiya (2022 to present)
+- Built payment services with Flask, PostgreSQL and Redis.
+- Containerized services with Docker and deployed them on AWS.
+- Wrote unit tests with pytest and set up GitHub Actions pipelines.
+
+SKILLS
+Python, Flask, Postgres, Redis, Docker, AWS, Git, Linux, Javscript
+
+EDUCATION
+B.Sc. in Software Engineering, Addis Ababa Science and Technology University

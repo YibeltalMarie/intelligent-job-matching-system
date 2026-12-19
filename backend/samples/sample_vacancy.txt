@@ -1,0 +1,11 @@
+Title: Backend Engineer (Python)
+
+We are hiring a backend engineer to build our core platform.
+
+Requirements:
+- Python, Django and PostgreSQL in production
+- Designing REST APIs
+- Docker and Kubernetes
+- 3+ years of professional experience
+
+Nice to have: Kafka, Terraform.
