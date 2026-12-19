@@ -1,0 +1,46 @@
+# Full stack: PostgreSQL, FastAPI backend and the React frontend (served by nginx).
+#   docker compose up --build
+#   docker compose exec backend python -m scripts.seed_data
+# Then open http://localhost:8080 (API docs at http://localhost:8000/docs)
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: jobmatch
+      POSTGRES_PASSWORD: jobmatch
+      POSTGRES_DB: jobmatch
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jobmatch"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://jobmatch:jobmatch@db:5432/jobmatch
+      CORS_ORIGINS: '["http://localhost:8080"]'
+      # set a private value before exposing the server: python -c "import secrets; print(secrets.token_urlsafe(48))"
+      SECRET_KEY: ${SECRET_KEY:-change-me-in-production-this-key-is-for-development-only}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@jobmatch.local}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin12345}
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
