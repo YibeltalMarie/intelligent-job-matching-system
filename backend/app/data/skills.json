@@ -1,0 +1,1697 @@
+{
+ "version": 1,
+ "skills": [
+  {
+   "id": "python",
+   "name": "Python",
+   "category": "language",
+   "aliases": [
+    "python3"
+   ]
+  },
+  {
+   "id": "java",
+   "name": "Java",
+   "category": "language",
+   "aliases": [
+    "java se",
+    "java ee",
+    "jdk"
+   ]
+  },
+  {
+   "id": "javascript",
+   "name": "JavaScript",
+   "category": "language",
+   "aliases": [
+    "js",
+    "ecmascript",
+    "es6"
+   ]
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "category": "language",
+   "aliases": [
+    "ts"
+   ]
+  },
+  {
+   "id": "csharp",
+   "name": "C#",
+   "category": "language",
+   "aliases": [
+    "c sharp",
+    "csharp"
+   ]
+  },
+  {
+   "id": "cpp",
+   "name": "C++",
+   "category": "language",
+   "aliases": [
+    "cplusplus",
+    "c plus plus"
+   ]
+  },
+  {
+   "id": "c",
+   "name": "C",
+   "category": "language",
+   "aliases": [
+    "c language",
+    "ansi c",
+    "c programming"
+   ]
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "category": "language",
+   "aliases": [
+    "golang"
+   ]
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "category": "language",
+   "aliases": [
+    "rustlang"
+   ]
+  },
+  {
+   "id": "kotlin",
+   "name": "Kotlin",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "id": "dart",
+   "name": "Dart",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "id": "php",
+   "name": "PHP",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "id": "ruby",
+   "name": "Ruby",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "id": "r",
+   "name": "R",
+   "category": "language",
+   "aliases": [
+    "r programming",
+    "rstudio"
+   ]
+  },
+  {
+   "id": "sql",
+   "name": "SQL",
+   "category": "data",
+   "aliases": [
+    "structured query language"
+   ]
+  },
+  {
+   "id": "bash",
+   "name": "Bash",
+   "category": "devops",
+   "aliases": [
+    "shell scripting",
+    "shell script"
+   ]
+  },
+  {
+   "id": "html",
+   "name": "HTML",
+   "category": "frontend",
+   "aliases": [
+    "html5"
+   ]
+  },
+  {
+   "id": "css",
+   "name": "CSS",
+   "category": "frontend",
+   "aliases": [
+    "css3"
+   ]
+  },
+  {
+   "id": "scala",
+   "name": "Scala",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "id": "matlab",
+   "name": "MATLAB",
+   "category": "language",
+   "aliases": []
+  },
+  {
+   "id": "django",
+   "name": "Django",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "id": "django_rest",
+   "name": "Django REST Framework",
+   "category": "backend",
+   "aliases": [
+    "drf",
+    "django rest"
+   ]
+  },
+  {
+   "id": "flask",
+   "name": "Flask",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "id": "fastapi",
+   "name": "FastAPI",
+   "category": "backend",
+   "aliases": [
+    "fast api"
+   ]
+  },
+  {
+   "id": "spring",
+   "name": "Spring",
+   "category": "backend",
+   "aliases": [
+    "spring framework"
+   ]
+  },
+  {
+   "id": "spring_boot",
+   "name": "Spring Boot",
+   "category": "backend",
+   "aliases": [
+    "springboot"
+   ]
+  },
+  {
+   "id": "hibernate",
+   "name": "Hibernate",
+   "category": "backend",
+   "aliases": [
+    "jpa"
+   ]
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js",
+   "category": "backend",
+   "aliases": [
+    "nodejs",
+    "node js"
+   ]
+  },
+  {
+   "id": "express",
+   "name": "Express",
+   "category": "backend",
+   "aliases": [
+    "express.js",
+    "expressjs"
+   ]
+  },
+  {
+   "id": "nestjs",
+   "name": "NestJS",
+   "category": "backend",
+   "aliases": [
+    "nest.js",
+    "nest js"
+   ]
+  },
+  {
+   "id": "dotnet",
+   "name": ".NET",
+   "category": "backend",
+   "aliases": [
+    "dotnet",
+    "asp.net",
+    "asp.net core",
+    "dot net"
+   ]
+  },
+  {
+   "id": "laravel",
+   "name": "Laravel",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "id": "rails",
+   "name": "Ruby on Rails",
+   "category": "backend",
+   "aliases": [
+    "rails",
+    "ror"
+   ]
+  },
+  {
+   "id": "graphql",
+   "name": "GraphQL",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "id": "rest_api",
+   "name": "REST APIs",
+   "category": "backend",
+   "aliases": [
+    "rest api",
+    "restful",
+    "restful api"
+   ]
+  },
+  {
+   "id": "grpc",
+   "name": "gRPC",
+   "category": "backend",
+   "aliases": []
+  },
+  {
+   "id": "microservices",
+   "name": "Microservices",
+   "category": "architecture",
+   "aliases": [
+    "microservice architecture"
+   ]
+  },
+  {
+   "id": "react",
+   "name": "React",
+   "category": "frontend",
+   "aliases": [
+    "reactjs",
+    "react.js",
+    "react js"
+   ]
+  },
+  {
+   "id": "nextjs",
+   "name": "Next.js",
+   "category": "frontend",
+   "aliases": [
+    "nextjs",
+    "next js"
+   ]
+  },
+  {
+   "id": "angular",
+   "name": "Angular",
+   "category": "frontend",
+   "aliases": [
+    "angularjs"
+   ]
+  },
+  {
+   "id": "vue",
+   "name": "Vue.js",
+   "category": "frontend",
+   "aliases": [
+    "vue",
+    "vuejs"
+   ]
+  },
+  {
+   "id": "redux",
+   "name": "Redux",
+   "category": "frontend",
+   "aliases": [
+    "redux toolkit"
+   ]
+  },
+  {
+   "id": "tailwind",
+   "name": "Tailwind CSS",
+   "category": "frontend",
+   "aliases": [
+    "tailwind",
+    "tailwindcss"
+   ]
+  },
+  {
+   "id": "sass",
+   "name": "Sass",
+   "category": "frontend",
+   "aliases": [
+    "scss"
+   ]
+  },
+  {
+   "id": "webpack",
+   "name": "Webpack",
+   "category": "frontend",
+   "aliases": []
+  },
+  {
+   "id": "jquery",
+   "name": "jQuery",
+   "category": "frontend",
+   "aliases": []
+  },
+  {
+   "id": "android",
+   "name": "Android",
+   "category": "mobile",
+   "aliases": [
+    "android sdk"
+   ]
+  },
+  {
+   "id": "ios",
+   "name": "iOS",
+   "category": "mobile",
+   "aliases": [
+    "ios development"
+   ]
+  },
+  {
+   "id": "flutter",
+   "name": "Flutter",
+   "category": "mobile",
+   "aliases": []
+  },
+  {
+   "id": "react_native",
+   "name": "React Native",
+   "category": "mobile",
+   "aliases": [
+    "react-native"
+   ]
+  },
+  {
+   "id": "swiftui",
+   "name": "SwiftUI",
+   "category": "mobile",
+   "aliases": []
+  },
+  {
+   "id": "jetpack_compose",
+   "name": "Jetpack Compose",
+   "category": "mobile",
+   "aliases": []
+  },
+  {
+   "id": "postgresql",
+   "name": "PostgreSQL",
+   "category": "database",
+   "aliases": [
+    "postgres",
+    "psql",
+    "postgre sql"
+   ]
+  },
+  {
+   "id": "mysql",
+   "name": "MySQL",
+   "category": "database",
+   "aliases": [
+    "mariadb"
+   ]
+  },
+  {
+   "id": "mongodb",
+   "name": "MongoDB",
+   "category": "database",
+   "aliases": [
+    "mongo"
+   ]
+  },
+  {
+   "id": "redis",
+   "name": "Redis",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "id": "sqlite",
+   "name": "SQLite",
+   "category": "database",
+   "aliases": []
+  },
+  {
+   "id": "oracle_db",
+   "name": "Oracle Database",
+   "category": "database",
+   "aliases": [
+    "oracle db",
+    "pl/sql",
+    "plsql"
+   ]
+  },
+  {
+   "id": "elasticsearch",
+   "name": "Elasticsearch",
+   "category": "database",
+   "aliases": [
+    "elastic search",
+    "elk"
+   ]
+  },
+  {
+   "id": "cassandra",
+   "name": "Cassandra",
+   "category": "database",
+   "aliases": [
+    "apache cassandra"
+   ]
+  },
+  {
+   "id": "kafka",
+   "name": "Kafka",
+   "category": "data",
+   "aliases": [
+    "apache kafka"
+   ]
+  },
+  {
+   "id": "spark",
+   "name": "Apache Spark",
+   "category": "data",
+   "aliases": [
+    "spark",
+    "pyspark"
+   ]
+  },
+  {
+   "id": "hadoop",
+   "name": "Hadoop",
+   "category": "data",
+   "aliases": [
+    "hdfs"
+   ]
+  },
+  {
+   "id": "airflow",
+   "name": "Airflow",
+   "category": "data",
+   "aliases": [
+    "apache airflow"
+   ]
+  },
+  {
+   "id": "etl",
+   "name": "ETL",
+   "category": "data",
+   "aliases": [
+    "data pipelines",
+    "data pipeline"
+   ]
+  },
+  {
+   "id": "pandas",
+   "name": "pandas",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "id": "numpy",
+   "name": "NumPy",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "id": "excel",
+   "name": "Excel",
+   "category": "data",
+   "aliases": [
+    "microsoft excel",
+    "ms excel"
+   ]
+  },
+  {
+   "id": "power_bi",
+   "name": "Power BI",
+   "category": "data",
+   "aliases": [
+    "powerbi"
+   ]
+  },
+  {
+   "id": "tableau",
+   "name": "Tableau",
+   "category": "data",
+   "aliases": []
+  },
+  {
+   "id": "data_analysis",
+   "name": "Data Analysis",
+   "category": "data",
+   "aliases": [
+    "data analytics",
+    "analytics"
+   ]
+  },
+  {
+   "id": "statistics",
+   "name": "Statistics",
+   "category": "data",
+   "aliases": [
+    "statistical analysis"
+   ]
+  },
+  {
+   "id": "machine_learning",
+   "name": "Machine Learning",
+   "category": "ml",
+   "aliases": [
+    "ml",
+    "machine-learning"
+   ]
+  },
+  {
+   "id": "deep_learning",
+   "name": "Deep Learning",
+   "category": "ml",
+   "aliases": [
+    "deep-learning",
+    "neural networks",
+    "neural network"
+   ]
+  },
+  {
+   "id": "scikit_learn",
+   "name": "scikit-learn",
+   "category": "ml",
+   "aliases": [
+    "sklearn",
+    "scikit learn"
+   ]
+  },
+  {
+   "id": "tensorflow",
+   "name": "TensorFlow",
+   "category": "ml",
+   "aliases": [
+    "tf2",
+    "keras"
+   ]
+  },
+  {
+   "id": "pytorch",
+   "name": "PyTorch",
+   "category": "ml",
+   "aliases": [
+    "torch"
+   ]
+  },
+  {
+   "id": "nlp",
+   "name": "NLP",
+   "category": "ml",
+   "aliases": [
+    "natural language processing"
+   ]
+  },
+  {
+   "id": "computer_vision",
+   "name": "Computer Vision",
+   "category": "ml",
+   "aliases": [
+    "opencv",
+    "image processing"
+   ]
+  },
+  {
+   "id": "llm",
+   "name": "Large Language Models",
+   "category": "ml",
+   "aliases": [
+    "llm",
+    "llms",
+    "large language model"
+   ]
+  },
+  {
+   "id": "transformers",
+   "name": "Hugging Face Transformers",
+   "category": "ml",
+   "aliases": [
+    "hugging face",
+    "huggingface",
+    "transformers"
+   ]
+  },
+  {
+   "id": "mlops",
+   "name": "MLOps",
+   "category": "ml",
+   "aliases": [
+    "ml ops",
+    "mlflow"
+   ]
+  },
+  {
+   "id": "langchain",
+   "name": "LangChain",
+   "category": "ml",
+   "aliases": []
+  },
+  {
+   "id": "docker",
+   "name": "Docker",
+   "category": "devops",
+   "aliases": [
+    "containers",
+    "containerization"
+   ]
+  },
+  {
+   "id": "kubernetes",
+   "name": "Kubernetes",
+   "category": "devops",
+   "aliases": [
+    "k8s"
+   ]
+  },
+  {
+   "id": "aws",
+   "name": "AWS",
+   "category": "cloud",
+   "aliases": [
+    "amazon web services",
+    "ec2",
+    "s3"
+   ]
+  },
+  {
+   "id": "azure",
+   "name": "Azure",
+   "category": "cloud",
+   "aliases": [
+    "microsoft azure"
+   ]
+  },
+  {
+   "id": "gcp",
+   "name": "Google Cloud",
+   "category": "cloud",
+   "aliases": [
+    "gcp",
+    "google cloud platform"
+   ]
+  },
+  {
+   "id": "terraform",
+   "name": "Terraform",
+   "category": "devops",
+   "aliases": []
+  },
+  {
+   "id": "ansible",
+   "name": "Ansible",
+   "category": "devops",
+   "aliases": []
+  },
+  {
+   "id": "ci_cd",
+   "name": "CI/CD",
+   "category": "devops",
+   "aliases": [
+    "ci cd",
+    "continuous integration",
+    "continuous delivery",
+    "github actions",
+    "gitlab ci",
+    "jenkins"
+   ]
+  },
+  {
+   "id": "linux",
+   "name": "Linux",
+   "category": "devops",
+   "aliases": [
+    "ubuntu",
+    "unix"
+   ]
+  },
+  {
+   "id": "nginx",
+   "name": "Nginx",
+   "category": "devops",
+   "aliases": []
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "category": "tools",
+   "aliases": [
+    "github",
+    "gitlab",
+    "version control"
+   ]
+  },
+  {
+   "id": "prometheus",
+   "name": "Prometheus",
+   "category": "devops",
+   "aliases": [
+    "grafana"
+   ]
+  },
+  {
+   "id": "unit_testing",
+   "name": "Unit Testing",
+   "category": "practice",
+   "aliases": [
+    "unit tests",
+    "pytest",
+    "junit",
+    "jest",
+    "tdd",
+    "test driven development"
+   ]
+  },
+  {
+   "id": "selenium",
+   "name": "Selenium",
+   "category": "practice",
+   "aliases": [
+    "cypress",
+    "playwright"
+   ]
+  },
+  {
+   "id": "agile",
+   "name": "Agile",
+   "category": "practice",
+   "aliases": [
+    "scrum",
+    "kanban"
+   ]
+  },
+  {
+   "id": "system_design",
+   "name": "System Design",
+   "category": "architecture",
+   "aliases": [
+    "software architecture",
+    "distributed systems"
+   ]
+  },
+  {
+   "id": "data_structures",
+   "name": "Data Structures and Algorithms",
+   "category": "practice",
+   "aliases": [
+    "data structures",
+    "algorithms",
+    "dsa",
+    "competitive programming"
+   ]
+  },
+  {
+   "id": "oop",
+   "name": "Object Oriented Programming",
+   "category": "practice",
+   "aliases": [
+    "oop",
+    "object-oriented programming",
+    "object oriented design"
+   ]
+  },
+  {
+   "id": "figma",
+   "name": "Figma",
+   "category": "design",
+   "aliases": [
+    "ui design",
+    "ux design"
+   ]
+  },
+  {
+   "id": "security",
+   "name": "Application Security",
+   "category": "practice",
+   "aliases": [
+    "owasp",
+    "cybersecurity",
+    "penetration testing"
+   ]
+  },
+  {
+   "id": "networking",
+   "name": "Computer Networking",
+   "category": "practice",
+   "aliases": [
+    "tcp/ip",
+    "networking"
+   ]
+  }
+ ],
+ "related": [
+  [
+   "python",
+   "django",
+   2
+  ],
+  [
+   "python",
+   "flask",
+   2
+  ],
+  [
+   "python",
+   "fastapi",
+   2
+  ],
+  [
+   "flask",
+   "django",
+   1
+  ],
+  [
+   "flask",
+   "fastapi",
+   1
+  ],
+  [
+   "django",
+   "fastapi",
+   1
+  ],
+  [
+   "django",
+   "django_rest",
+   1
+  ],
+  [
+   "fastapi",
+   "rest_api",
+   1
+  ],
+  [
+   "django_rest",
+   "rest_api",
+   1
+  ],
+  [
+   "flask",
+   "rest_api",
+   1
+  ],
+  [
+   "express",
+   "rest_api",
+   1
+  ],
+  [
+   "spring_boot",
+   "rest_api",
+   1
+  ],
+  [
+   "java",
+   "spring",
+   2
+  ],
+  [
+   "spring",
+   "spring_boot",
+   1
+  ],
+  [
+   "spring_boot",
+   "hibernate",
+   1.5
+  ],
+  [
+   "java",
+   "kotlin",
+   1.5
+  ],
+  [
+   "kotlin",
+   "android",
+   1.5
+  ],
+  [
+   "java",
+   "android",
+   2
+  ],
+  [
+   "java",
+   "scala",
+   2
+  ],
+  [
+   "javascript",
+   "typescript",
+   1
+  ],
+  [
+   "javascript",
+   "nodejs",
+   1.5
+  ],
+  [
+   "nodejs",
+   "express",
+   1
+  ],
+  [
+   "express",
+   "nestjs",
+   1.5
+  ],
+  [
+   "typescript",
+   "nestjs",
+   1.5
+  ],
+  [
+   "typescript",
+   "angular",
+   1.5
+  ],
+  [
+   "javascript",
+   "react",
+   1.5
+  ],
+  [
+   "react",
+   "nextjs",
+   1
+  ],
+  [
+   "react",
+   "redux",
+   1
+  ],
+  [
+   "react",
+   "vue",
+   2
+  ],
+  [
+   "vue",
+   "angular",
+   2
+  ],
+  [
+   "react",
+   "angular",
+   2
+  ],
+  [
+   "react",
+   "react_native",
+   1
+  ],
+  [
+   "html",
+   "css",
+   1
+  ],
+  [
+   "css",
+   "sass",
+   1
+  ],
+  [
+   "css",
+   "tailwind",
+   1
+  ],
+  [
+   "javascript",
+   "jquery",
+   1.5
+  ],
+  [
+   "webpack",
+   "react",
+   2
+  ],
+  [
+   "html",
+   "javascript",
+   1.5
+  ],
+  [
+   "csharp",
+   "dotnet",
+   1
+  ],
+  [
+   "cpp",
+   "c",
+   1
+  ],
+  [
+   "cpp",
+   "csharp",
+   2.5
+  ],
+  [
+   "java",
+   "csharp",
+   2
+  ],
+  [
+   "php",
+   "laravel",
+   1
+  ],
+  [
+   "ruby",
+   "rails",
+   1
+  ],
+  [
+   "go",
+   "grpc",
+   2
+  ],
+  [
+   "go",
+   "microservices",
+   2
+  ],
+  [
+   "rust",
+   "cpp",
+   2.5
+  ],
+  [
+   "swift",
+   "ios",
+   1
+  ],
+  [
+   "swift",
+   "swiftui",
+   1
+  ],
+  [
+   "swiftui",
+   "ios",
+   1
+  ],
+  [
+   "kotlin",
+   "jetpack_compose",
+   1.5
+  ],
+  [
+   "android",
+   "jetpack_compose",
+   1
+  ],
+  [
+   "dart",
+   "flutter",
+   1
+  ],
+  [
+   "flutter",
+   "react_native",
+   2
+  ],
+  [
+   "sql",
+   "postgresql",
+   1
+  ],
+  [
+   "sql",
+   "mysql",
+   1
+  ],
+  [
+   "postgresql",
+   "mysql",
+   1
+  ],
+  [
+   "sql",
+   "sqlite",
+   1
+  ],
+  [
+   "sql",
+   "oracle_db",
+   1.5
+  ],
+  [
+   "mongodb",
+   "redis",
+   2
+  ],
+  [
+   "mongodb",
+   "cassandra",
+   2
+  ],
+  [
+   "elasticsearch",
+   "mongodb",
+   2.5
+  ],
+  [
+   "kafka",
+   "spark",
+   2
+  ],
+  [
+   "spark",
+   "hadoop",
+   1.5
+  ],
+  [
+   "airflow",
+   "etl",
+   1
+  ],
+  [
+   "spark",
+   "etl",
+   1.5
+  ],
+  [
+   "pandas",
+   "numpy",
+   1
+  ],
+  [
+   "python",
+   "pandas",
+   1.5
+  ],
+  [
+   "pandas",
+   "data_analysis",
+   1
+  ],
+  [
+   "excel",
+   "data_analysis",
+   1.5
+  ],
+  [
+   "power_bi",
+   "tableau",
+   1
+  ],
+  [
+   "data_analysis",
+   "power_bi",
+   1.5
+  ],
+  [
+   "data_analysis",
+   "statistics",
+   1.5
+  ],
+  [
+   "r",
+   "statistics",
+   1.5
+  ],
+  [
+   "python",
+   "r",
+   2.5
+  ],
+  [
+   "matlab",
+   "numpy",
+   2.5
+  ],
+  [
+   "machine_learning",
+   "scikit_learn",
+   1
+  ],
+  [
+   "machine_learning",
+   "deep_learning",
+   1.5
+  ],
+  [
+   "deep_learning",
+   "tensorflow",
+   1
+  ],
+  [
+   "deep_learning",
+   "pytorch",
+   1
+  ],
+  [
+   "tensorflow",
+   "pytorch",
+   1
+  ],
+  [
+   "deep_learning",
+   "nlp",
+   1.5
+  ],
+  [
+   "deep_learning",
+   "computer_vision",
+   1.5
+  ],
+  [
+   "nlp",
+   "transformers",
+   1
+  ],
+  [
+   "nlp",
+   "llm",
+   1
+  ],
+  [
+   "llm",
+   "transformers",
+   1
+  ],
+  [
+   "llm",
+   "langchain",
+   1
+  ],
+  [
+   "machine_learning",
+   "mlops",
+   2
+  ],
+  [
+   "statistics",
+   "machine_learning",
+   2
+  ],
+  [
+   "numpy",
+   "scikit_learn",
+   2
+  ],
+  [
+   "docker",
+   "kubernetes",
+   1
+  ],
+  [
+   "kubernetes",
+   "terraform",
+   2
+  ],
+  [
+   "terraform",
+   "ansible",
+   1.5
+  ],
+  [
+   "aws",
+   "azure",
+   1.5
+  ],
+  [
+   "aws",
+   "gcp",
+   1.5
+  ],
+  [
+   "azure",
+   "gcp",
+   1.5
+  ],
+  [
+   "aws",
+   "terraform",
+   2
+  ],
+  [
+   "docker",
+   "ci_cd",
+   1.5
+  ],
+  [
+   "linux",
+   "bash",
+   1
+  ],
+  [
+   "linux",
+   "docker",
+   2
+  ],
+  [
+   "nginx",
+   "linux",
+   2
+  ],
+  [
+   "prometheus",
+   "kubernetes",
+   2
+  ],
+  [
+   "mlops",
+   "docker",
+   2
+  ],
+  [
+   "git",
+   "ci_cd",
+   2
+  ],
+  [
+   "unit_testing",
+   "selenium",
+   2
+  ],
+  [
+   "microservices",
+   "docker",
+   2
+  ],
+  [
+   "microservices",
+   "system_design",
+   1.5
+  ],
+  [
+   "rest_api",
+   "microservices",
+   2
+  ],
+  [
+   "grpc",
+   "microservices",
+   1.5
+  ],
+  [
+   "graphql",
+   "rest_api",
+   1.5
+  ],
+  [
+   "data_structures",
+   "oop",
+   2.5
+  ],
+  [
+   "networking",
+   "linux",
+   2
+  ],
+  [
+   "security",
+   "networking",
+   2
+  ],
+  [
+   "figma",
+   "css",
+   3
+  ]
+ ],
+ "prerequisites": [
+  [
+   "python",
+   "django"
+  ],
+  [
+   "django",
+   "django_rest"
+  ],
+  [
+   "python",
+   "flask"
+  ],
+  [
+   "python",
+   "fastapi"
+  ],
+  [
+   "rest_api",
+   "django_rest"
+  ],
+  [
+   "java",
+   "spring"
+  ],
+  [
+   "spring",
+   "spring_boot"
+  ],
+  [
+   "sql",
+   "hibernate"
+  ],
+  [
+   "java",
+   "hibernate"
+  ],
+  [
+   "java",
+   "android"
+  ],
+  [
+   "kotlin",
+   "jetpack_compose"
+  ],
+  [
+   "html",
+   "css"
+  ],
+  [
+   "html",
+   "javascript"
+  ],
+  [
+   "css",
+   "sass"
+  ],
+  [
+   "css",
+   "tailwind"
+  ],
+  [
+   "javascript",
+   "typescript"
+  ],
+  [
+   "javascript",
+   "react"
+  ],
+  [
+   "react",
+   "redux"
+  ],
+  [
+   "react",
+   "nextjs"
+  ],
+  [
+   "react",
+   "react_native"
+  ],
+  [
+   "javascript",
+   "nodejs"
+  ],
+  [
+   "nodejs",
+   "express"
+  ],
+  [
+   "typescript",
+   "nestjs"
+  ],
+  [
+   "express",
+   "nestjs"
+  ],
+  [
+   "typescript",
+   "angular"
+  ],
+  [
+   "javascript",
+   "vue"
+  ],
+  [
+   "csharp",
+   "dotnet"
+  ],
+  [
+   "php",
+   "laravel"
+  ],
+  [
+   "ruby",
+   "rails"
+  ],
+  [
+   "swift",
+   "swiftui"
+  ],
+  [
+   "swift",
+   "ios"
+  ],
+  [
+   "dart",
+   "flutter"
+  ],
+  [
+   "sql",
+   "postgresql"
+  ],
+  [
+   "sql",
+   "mysql"
+  ],
+  [
+   "sql",
+   "oracle_db"
+  ],
+  [
+   "python",
+   "pandas"
+  ],
+  [
+   "numpy",
+   "pandas"
+  ],
+  [
+   "python",
+   "numpy"
+  ],
+  [
+   "pandas",
+   "data_analysis"
+  ],
+  [
+   "statistics",
+   "machine_learning"
+  ],
+  [
+   "python",
+   "machine_learning"
+  ],
+  [
+   "numpy",
+   "scikit_learn"
+  ],
+  [
+   "machine_learning",
+   "scikit_learn"
+  ],
+  [
+   "machine_learning",
+   "deep_learning"
+  ],
+  [
+   "deep_learning",
+   "tensorflow"
+  ],
+  [
+   "deep_learning",
+   "pytorch"
+  ],
+  [
+   "deep_learning",
+   "nlp"
+  ],
+  [
+   "deep_learning",
+   "computer_vision"
+  ],
+  [
+   "nlp",
+   "transformers"
+  ],
+  [
+   "transformers",
+   "llm"
+  ],
+  [
+   "llm",
+   "langchain"
+  ],
+  [
+   "machine_learning",
+   "mlops"
+  ],
+  [
+   "docker",
+   "mlops"
+  ],
+  [
+   "linux",
+   "docker"
+  ],
+  [
+   "docker",
+   "kubernetes"
+  ],
+  [
+   "linux",
+   "bash"
+  ],
+  [
+   "git",
+   "ci_cd"
+  ],
+  [
+   "python",
+   "airflow"
+  ],
+  [
+   "sql",
+   "etl"
+  ],
+  [
+   "python",
+   "spark"
+  ],
+  [
+   "rest_api",
+   "microservices"
+  ],
+  [
+   "docker",
+   "microservices"
+  ],
+  [
+   "rest_api",
+   "graphql"
+  ],
+  [
+   "data_structures",
+   "system_design"
+  ]
+ ]
+}

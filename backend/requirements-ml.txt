@@ -1,0 +1,4 @@
+# Optional: sentence embeddings for the semantic feature (large download, CPU is fine)
+# Enable with ENABLE_EMBEDDINGS=true in backend/.env
+-r requirements.txt
+sentence-transformers>=3.0
